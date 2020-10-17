@@ -1,0 +1,1 @@
+Hi, unlike the main cState Documentation Wiki, everything you need to know for this project is [in the README](https://github.com/cstate/html-embed/blob/main/README.md)!
